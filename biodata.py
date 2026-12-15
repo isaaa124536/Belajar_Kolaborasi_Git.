@@ -1,2 +1,4 @@
 nama = "Isa Fajar Raditya"
-kota = "Gunung Kidul"
+=======
+kota = "Manado"
+
